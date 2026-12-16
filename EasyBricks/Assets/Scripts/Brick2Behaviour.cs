@@ -13,12 +13,12 @@ public class Brick2Behaviour : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
     }
 
+
     // Update is called once per frame
     void Update()
     {
         
     }
-
     private void OnCollisionEnter2D(Collision2D collision) {
         hits++;
 

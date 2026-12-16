@@ -9,6 +9,7 @@ TagManager:
   - Bronze
   - Enemy
   - Silver
+  - Gold
   layers:
   - Default
   - TransparentFX
